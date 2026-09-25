@@ -15,7 +15,7 @@ I'm an AI/ML Engineer and a **DAAD Scholarship holder** currently pursuing my **
 - 🌱 **Deepening:** My expertise in **Agentic workflows, MLOps**, and optimizing inference latency for state-of-the-art open-source models using tools like Ollama and vLLM.
 - 👯 **Collaborating:** Open to collaborating on **Applied LLMs, Multimodal Information Retrieval, and MedTech Computer Vision**.
 - 💬 **Ask me about:** Open-source LLM Orchestration, Hybrid Vector Search, Image Segmentation (U-Net), and deploying AI with Docker.
-- 📫 **Reach me at:** **prithubanik123@gmail.com**
+- 📫 **Reach me at:** **prithu.banik.work.com**
 
 ---
 
