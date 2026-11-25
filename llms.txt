@@ -1,0 +1,18 @@
+# Prithu Banik
+
+Applied AI/ML Researcher based in Aalen, Germany.
+
+Areas: Computer Vision, Scientific Imaging, Quantitative Microscopy, Multimodal AI, Vision-Language Models, LLM Agents, NLP and AI for Scientific Discovery.
+
+Education: M.Sc. Advanced Materials and Manufacturing, Hochschule Aalen (expected February 2027); B.Tech. Computer Science and Engineering (AI & ML), Presidency University (2021–2025).
+
+Current thesis: An Agentic Large Language Model Pipeline for Structured Extraction of Magnetic Properties from Rare-Earth Permanent-Magnet Scientific Literature.
+
+Selected work: scientific literature extraction; battery microstructure segmentation and morphometry; automated electrode overhang measurement; multimodal research assistant; AutoBoard AI.
+
+Publication: “Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries” — Micron, accepted and under production.
+
+Contact: prithu.banik.work@gmail.com
+GitHub: https://github.com/prithubanik
+LinkedIn: https://linkedin.com/in/prithubanik
+CV: assets/Prithu_Banik_CV.pdf

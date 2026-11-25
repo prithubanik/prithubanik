@@ -1,6 +1,8 @@
 <h1 align="center">Hi 👋, I'm Prithu Banik</h1>
 <h3 align="center">AI/ML Engineer | Agentic AI, Multimodal RAG & Computer Vision</h3>
 
+<p align="center"><a href="https://prithubanik.github.io/">Visit my portfolio</a></p>
+
 <p align="center">
   <a href="https://linkedin.com/in/prithubanik" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>

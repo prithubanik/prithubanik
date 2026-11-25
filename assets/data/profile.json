@@ -1,0 +1,65 @@
+{
+  "name": "Prithu Banik",
+  "role": "Applied AI/ML Researcher",
+  "location": "Aalen, Germany",
+  "availability": "Open to AI/ML research, research assistant, working-student and PhD opportunities",
+  "education": [
+    {
+      "degree": "M.Sc. Advanced Materials and Manufacturing",
+      "institution": "Hochschule Aalen",
+      "period": "2025–February 2027 (expected)"
+    },
+    {
+      "degree": "B.Tech. Computer Science and Engineering (AI & ML)",
+      "institution": "Presidency University",
+      "period": "2021–2025"
+    }
+  ],
+  "interests": [
+    "Computer Vision",
+    "Scientific Imaging",
+    "Quantitative Microscopy",
+    "Multimodal AI",
+    "Vision-Language Models",
+    "LLM Agents",
+    "AI for Scientific Discovery"
+  ],
+  "links": {
+    "website": "https://prithubanik.github.io/",
+    "github": "https://github.com/prithubanik",
+    "linkedin": "https://linkedin.com/in/prithubanik",
+    "email": "prithu.banik.work@gmail.com"
+  },
+  "featured_work": [
+    {
+      "title": "Agentic scientific literature extraction",
+      "area": "LLMs · NLP · Scientific data",
+      "status": "Master’s thesis · Ongoing"
+    },
+    {
+      "title": "Battery microstructure segmentation and morphometry",
+      "area": "Computer vision · Scientific imaging",
+      "status": "Research · Micron paper accepted, under production"
+    },
+    {
+      "title": "Automated electrode overhang measurement",
+      "area": "Segmentation · Metrology",
+      "status": "GitHub project"
+    },
+    {
+      "title": "Vision-language assistant for scientific research",
+      "area": "Multimodal AI · RAG",
+      "status": "IMFAA research system"
+    },
+    {
+      "title": "AutoBoard AI",
+      "area": "Agentic AI · Data analytics",
+      "status": "Open-source project"
+    }
+  ],
+  "publication": {
+    "title": "Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries",
+    "journal": "Micron",
+    "status": "Accepted · Under production"
+  }
+}

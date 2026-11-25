@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prithubanik.github.io/sitemap.xml
