@@ -1,6 +1,14 @@
 {
   "name": "Prithu Banik",
   "role": "Machine Learning Researcher",
+  "research_scope": "Applying computer vision, multimodal AI and evidence-grounded methods to scientific questions across domains; materials science is the current research setting, not a limit.",
+  "open_to_domains": [
+    "Materials science",
+    "Computational chemistry",
+    "Brain-computer interfaces",
+    "Environmental science",
+    "Interdisciplinary scientific AI"
+  ],
   "location": "Aalen, Germany",
   "availability": "Seeking funded doctoral opportunities from March 2027; open to relocation",
   "education": [
@@ -39,22 +47,26 @@
     {
       "title": "Battery microstructure segmentation and morphometry",
       "area": "Computer vision · Scientific imaging",
-      "status": "Published · Micron 210, Article 104148"
+      "status": "Published · Micron 210, Article 104148",
+      "url": "https://github.com/prithubanik/anode-cathode-Particle-analysis-Limi-SEM-1000x"
     },
     {
       "title": "Automated electrode overhang measurement",
       "area": "Segmentation · Metrology",
-      "status": "GitHub project"
+      "status": "GitHub project",
+      "url": "https://github.com/prithubanik/anode-cathode-distance"
     },
     {
       "title": "Vision-language assistant for scientific research",
       "area": "Multimodal AI · RAG",
-      "status": "IMFAA research system"
+      "status": "IMFAA research system · Repository in development",
+      "url": "https://github.com/prithubanik/-On-Premise-Multimodal-LLM-Based-Agentic-AI-Assistant-for-Materials-Science"
     },
     {
       "title": "AutoBoard AI",
       "area": "Agentic AI · Data analytics",
-      "status": "Open-source project"
+      "status": "Open-source project",
+      "url": "https://github.com/prithubanik/autoboard-ai"
     }
   ],
   "publication": {

@@ -7,7 +7,7 @@
   <a href="https://linkedin.com/in/prithubanik" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-I'm a **machine-learning researcher** and **DAAD Scholarship holder** pursuing an **M.Sc. research master’s in applied artificial intelligence for materials science** at Aalen University, Germany. My work spans locally deployed **agentic LLM/VLM pipelines**, multimodal RAG, evidence-grounded scientific information extraction, and scientific computer vision for microscopy and battery microstructure analysis. I am second author of a peer-reviewed **Micron** study: *Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries* (2026, DOI: 10.1016/j.micron.2026.104148).
+I'm a **machine-learning researcher** and **DAAD Scholarship holder** pursuing an **M.Sc. research master’s in Applied Materials Science** at Aalen University, Germany. My path began in computer science and led into interdisciplinary AI research. Materials science is my current research setting, not a limit: I’m open to applying computer vision, multimodal AI and evidence-grounded methods to scientific questions across domains. I am second author of a peer-reviewed **Micron** study: *Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries* (2026, DOI: 10.1016/j.micron.2026.104148).
 
 ---
 
@@ -15,9 +15,16 @@ I'm a **machine-learning researcher** and **DAAD Scholarship holder** pursuing a
 
 - 🔭 **Building:** An agentic multimodal pipeline for traceable extraction of magnetic-property data from rare-earth permanent-magnet scientific literature.
 - 🌱 **Deepening:** My expertise in **Agentic workflows, MLOps**, and optimizing inference latency for state-of-the-art open-source models using tools like Ollama and vLLM.
-- 👯 **Collaborating:** Open to collaborating on **Applied LLMs, Multimodal Information Retrieval, and MedTech Computer Vision**.
+- 👯 **Collaborating:** Open to research collaborations across scientific domains, especially **scientific AI, multimodal information retrieval, trustworthy LLMs, and computer vision**.
 - 💬 **Ask me about:** Open-source LLM Orchestration, Hybrid Vector Search, Image Segmentation (U-Net), and deploying AI with Docker.
 - 📫 **Reach me at:** **prithu.banik.work@gmail.com**
+
+### Selected Projects
+
+- [Battery particle segmentation and analysis](https://github.com/prithubanik/anode-cathode-Particle-analysis-Limi-SEM-1000x)
+- [Automated electrode overhang measurement](https://github.com/prithubanik/anode-cathode-distance)
+- [AutoBoard AI](https://github.com/prithubanik/autoboard-ai)
+- [Multimodal research assistant](https://github.com/prithubanik/-On-Premise-Multimodal-LLM-Based-Agentic-AI-Assistant-for-Materials-Science) (repository in development)
 
 ---
 

@@ -1,16 +1,20 @@
 # Prithu Banik
 
-Applied AI/ML Researcher based in Aalen, Germany.
+Machine Learning Researcher based in Aalen, Germany.
 
-Areas: Computer Vision, Scientific Imaging, Quantitative Microscopy, Multimodal AI, Vision-Language Models, LLM Agents, NLP and AI for Scientific Discovery.
+Research story: I began in computer science and moved into interdisciplinary AI research. Materials science is my current setting, not the boundary of my interests; I welcome scientific collaborations across domains and build methods for computer vision, multimodal retrieval, evidence-grounded information extraction and scientific AI.
 
-Education: M.Sc. Advanced Materials and Manufacturing, Hochschule Aalen (expected February 2027); B.Tech. Computer Science and Engineering (AI & ML), Presidency University (2021–2025).
+Education: M.Sc. Research Master’s in Applied Materials Science, Hochschule Aalen (expected February 2027); B.Tech. Computer Science and Engineering (AI & ML), Presidency University (2021–2025).
 
 Current thesis: An Agentic Large Language Model Pipeline for Structured Extraction of Magnetic Properties from Rare-Earth Permanent-Magnet Scientific Literature.
 
-Selected work: scientific literature extraction; battery microstructure segmentation and morphometry; automated electrode overhang measurement; multimodal research assistant; AutoBoard AI.
+Selected work and source code:
+- Battery microstructure segmentation and morphometry: https://github.com/prithubanik/anode-cathode-Particle-analysis-Limi-SEM-1000x
+- Automated electrode overhang measurement: https://github.com/prithubanik/anode-cathode-distance
+- Scientific research multimodal assistant (repository in development): https://github.com/prithubanik/-On-Premise-Multimodal-LLM-Based-Agentic-AI-Assistant-for-Materials-Science
+- AutoBoard AI: https://github.com/prithubanik/autoboard-ai
 
-Publication: “Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries” — Micron, accepted and under production.
+Publication: “Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries” — published in Micron 210 (2026), Article 104148; second author. DOI: https://doi.org/10.1016/j.micron.2026.104148
 
 Contact: prithu.banik.work@gmail.com
 GitHub: https://github.com/prithubanik
