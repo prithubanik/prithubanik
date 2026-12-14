@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm Prithu Banik</h1>
 <h3 align="center">Machine Learning Researcher | Agentic LLMs & Multimodal AI</h3>
 
-<p align="center"><a href="https://prithubanik.github.io/">Visit my portfolio</a></p>
+<p align="center"><a href="https://prithubanik.github.io/prithubanik/">Visit my portfolio</a></p>
 
 <p align="center">
   <a href="https://linkedin.com/in/prithubanik" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
