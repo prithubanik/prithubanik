@@ -141,7 +141,7 @@
     ['AutoBoard AI', 'GitHub project', 'LangGraph agent, DuckDB, data profiling, chart generation and visual QA.', 'https://github.com/prithubanik/autoboard-ai'],
     ['Multimodal research assistant', 'Research project', 'On-premise RAG, Qdrant, cross-modal retrieval, scientific publications, micrograph collections.', '#work'],
     ['IMFAA research experience', 'Experience', 'Machine Learning Research Assistant and Machine Learning Intern at the Institute for Materials Research, Aalen University.', '#journey'],
-    ['Download CV', 'Document', 'PDF resume, skills, experience, education, publications.', 'assets/Prithu_Banik_CV.pdf']
+    ['Download CV', 'Document', 'PDF resume, skills, experience, education, publications.', 'assets/Prithu_Banik_CV.pdf?v=20261214']
   ];
   const renderSearch = query => {
     const q = query.trim().toLowerCase(); searchResults.replaceChildren();
