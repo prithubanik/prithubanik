@@ -1,11 +1,11 @@
 {
   "name": "Prithu Banik",
-  "role": "Applied AI/ML Researcher",
+  "role": "Machine Learning Researcher",
   "location": "Aalen, Germany",
-  "availability": "Open to AI/ML research, research assistant, working-student and PhD opportunities",
+  "availability": "Seeking funded doctoral opportunities from March 2027; open to relocation",
   "education": [
     {
-      "degree": "M.Sc. Advanced Materials and Manufacturing",
+      "degree": "M.Sc. Research Master’s (Applied Materials Science)",
       "institution": "Hochschule Aalen",
       "period": "2025–February 2027 (expected)"
     },
@@ -39,7 +39,7 @@
     {
       "title": "Battery microstructure segmentation and morphometry",
       "area": "Computer vision · Scientific imaging",
-      "status": "Research · Micron paper accepted, under production"
+      "status": "Published · Micron 210, Article 104148"
     },
     {
       "title": "Automated electrode overhang measurement",
@@ -60,6 +60,8 @@
   "publication": {
     "title": "Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries",
     "journal": "Micron",
-    "status": "Accepted · Under production"
+    "status": "Published in 2026",
+    "doi": "10.1016/j.micron.2026.104148",
+    "authors": "Second author"
   }
 }

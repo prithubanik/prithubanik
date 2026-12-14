@@ -135,7 +135,7 @@
     ['Computer vision & scientific imaging', 'Research area', 'Deep learning, microscopy image analysis, segmentation, object detection, quantitative characterisation, PyTorch, OpenCV, Mask2Former, SAM3, U-Net, 3D vision.', '#research'],
     ['LLMs, NLP & knowledge extraction', 'Research area', 'Agentic workflows, scientific literature, structured output, evidence extraction, knowledge graph, RAG, LangGraph, Pydantic, Gemma.', '#research'],
     ['Multimodal AI & VLMs', 'Research area', 'Vision-language models, image and text retrieval, multimodal systems, RAG, Qdrant, Ollama.', '#research'],
-    ['Micron cathode microstructure paper', 'Publication', 'Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries. Accepted under production.', '#publication-micron'],
+    ['Micron cathode microstructure paper', 'Publication', 'Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries. Published in Micron 210, Article 104148, DOI 10.1016/j.micron.2026.104148.', '#publication-micron'],
     ['Scientific data extraction pipeline', 'Master’s thesis', 'Rare-earth permanent magnets, magnetic properties, tables, plots, evidence provenance, SQLite knowledge graph, structured extraction.', '#project-thesis'],
     ['Electrode overhang measurement', 'GitHub project', 'Mask2Former, anode cathode segmentation, high-resolution microscopy, calibrated physical distances.', 'https://github.com/prithubanik/anode-cathode-distance'],
     ['AutoBoard AI', 'GitHub project', 'LangGraph agent, DuckDB, data profiling, chart generation and visual QA.', 'https://github.com/prithubanik/autoboard-ai'],

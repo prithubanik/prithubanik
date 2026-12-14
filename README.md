@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Prithu Banik</h1>
-<h3 align="center">AI/ML Engineer | Agentic AI, Multimodal RAG & Computer Vision</h3>
+<h3 align="center">Machine Learning Researcher | Agentic LLMs & Multimodal AI</h3>
 
 <p align="center"><a href="https://prithubanik.github.io/">Visit my portfolio</a></p>
 
@@ -7,17 +7,17 @@
   <a href="https://linkedin.com/in/prithubanik" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
-I'm an AI/ML Engineer and a **DAAD Scholarship holder** currently pursuing my **M.Sc. at Aalen University, Germany**. My current engineering focus lies at the intersection of **Agentic AI, Information Retrieval, and Computer Vision**. I specialize in building production-ready, containerized AI architectures and leveraging the most recent **open-source networks and LLMs** (like Gemma 3, Llama 3, and Mistral) for self-hosted Multimodal RAG pipelines. As a published researcher (**Springer, Elsevier**), I am deeply passionate about applying cutting-edge open-source AI to solve complex, real-world data bottlenecks.
+I'm a **machine-learning researcher** and **DAAD Scholarship holder** pursuing an **M.Sc. research master’s in applied artificial intelligence for materials science** at Aalen University, Germany. My work spans locally deployed **agentic LLM/VLM pipelines**, multimodal RAG, evidence-grounded scientific information extraction, and scientific computer vision for microscopy and battery microstructure analysis. I am second author of a peer-reviewed **Micron** study: *Correlative multiscale microscopy and machine learning for quantitative analysis of cathode microstructural fragmentation in lithium-ion batteries* (2026, DOI: 10.1016/j.micron.2026.104148).
 
 ---
 
 ### 🚀 Current Focus & Milestones
 
-- 🔭 **Building:** A containerized Agentic RAG architecture using **Gemma 3 (27B), FAISS, and BM25** with advanced OCR preprocessing for automated research synthesis.
+- 🔭 **Building:** An agentic multimodal pipeline for traceable extraction of magnetic-property data from rare-earth permanent-magnet scientific literature.
 - 🌱 **Deepening:** My expertise in **Agentic workflows, MLOps**, and optimizing inference latency for state-of-the-art open-source models using tools like Ollama and vLLM.
 - 👯 **Collaborating:** Open to collaborating on **Applied LLMs, Multimodal Information Retrieval, and MedTech Computer Vision**.
 - 💬 **Ask me about:** Open-source LLM Orchestration, Hybrid Vector Search, Image Segmentation (U-Net), and deploying AI with Docker.
-- 📫 **Reach me at:** **prithu.banik.work.com**
+- 📫 **Reach me at:** **prithu.banik.work@gmail.com**
 
 ---
 
